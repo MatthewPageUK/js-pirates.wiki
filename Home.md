@@ -24,3 +24,18 @@ Resources can be stolen, purchased and traded at ports.
 * Gun Powder
 * Cannon Balls
 * Ancient Relics
+
+# Creatures
+
+Creatures can do damage
+
+* Sea monster
+* Giant squid
+* Future Shark
+
+# Decorations
+
+* Birds flying
+* Waves
+* Dolphins jumping
+
